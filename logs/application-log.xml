@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Events xmlns="http://logging.apache.org/log4j/2.0/events">
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956881224" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956881" nanoOfSecond="224496100"/>
+    <Message>Iniciando configuración de Hibernate...</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956881561" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956881" nanoOfSecond="561558900"/>
+    <Message>Archivo de configuración cargado correctamente</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956881561" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956881" nanoOfSecond="561558900"/>
+    <Message>Entidades registradas: Usuario, Perfil</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956881565" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956881" nanoOfSecond="565565900"/>
+    <Message>ServiceRegistry creado correctamente</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956882418" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956882" nanoOfSecond="418243300"/>
+    <Message>SessionFactory creada exitosamente</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956882418" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956882" nanoOfSecond="418243300"/>
+    <Message>Conexión a base de datos Oracle establecida: XEPDB1</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956882419" thread="AWT-EventQueue-0" level="INFO" loggerName="Form.FormularioAppORM" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956882" nanoOfSecond="419242600"/>
+    <Message>Aplicación iniciada correctamente</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956882557" thread="AWT-EventQueue-0" level="DEBUG" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956882" nanoOfSecond="557369100"/>
+    <Message>Listando todos los usuarios</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956882669" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956882" nanoOfSecond="669413100"/>
+    <Message>Se obtuvieron 1 usuarios de la base de datos</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956882671" thread="AWT-EventQueue-0" level="INFO" loggerName="Form.FormularioAppORM" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956882" nanoOfSecond="671410200"/>
+    <Message>Formulario inicializado correctamente</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956899705" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956899" nanoOfSecond="705185700"/>
+    <Message>=== INICIANDO REGISTRO DE USUARIO ===</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956899706" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956899" nanoOfSecond="706192000"/>
+    <Message>Usuario: Pool, Nombre: pool</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956899711" thread="AWT-EventQueue-0" level="WARN" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956899" nanoOfSecond="711191500"/>
+    <Message>Validación de correo fallida: El formato del correo electrónico es inválido (ejemplo: usuario@dominio.com)</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956912512" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956912" nanoOfSecond="512681600"/>
+    <Message>=== INICIANDO REGISTRO DE USUARIO ===</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956912514" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956912" nanoOfSecond="514188300"/>
+    <Message>Usuario: Pool, Nombre: pool</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956912522" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956912" nanoOfSecond="522194800"/>
+    <Message>Intentando insertar usuario: Pool</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956912563" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956912" nanoOfSecond="563271500"/>
+    <Message>Usuario insertado exitosamente - ID: 9, Usuario: Pool</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956912563" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956912" nanoOfSecond="563271500"/>
+    <Message>Perfil creado automáticamente - ID: 9</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956912563" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956912" nanoOfSecond="563271500"/>
+    <Message>Usuario registrado exitosamente: Pool</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956912564" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956912" nanoOfSecond="564272400"/>
+    <Message>=== REGISTRO COMPLETADO CON ÉXITO ===</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956913766" thread="AWT-EventQueue-0" level="DEBUG" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956913" nanoOfSecond="766183000"/>
+    <Message>Listando todos los usuarios</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956913770" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956913" nanoOfSecond="770184800"/>
+    <Message>Se obtuvieron 2 usuarios de la base de datos</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923757" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="757344800"/>
+    <Message>=== INICIANDO ELIMINACIÓN DE USUARIO ===</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923758" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="758342400"/>
+    <Message>ID Usuario: 7</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923763" thread="AWT-EventQueue-0" level="DEBUG" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="763342300"/>
+    <Message>Usuario encontrado - ID: 7, Usuario: admin</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923764" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="764341000"/>
+    <Message>Intentando eliminar usuario con ID: 7</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923792" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="792618800"/>
+    <Message>Usuario eliminado exitosamente - ID: 7, Usuario: admin</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923792" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="792618800"/>
+    <Message>Perfil eliminado automáticamente por relación en cascada</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923792" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="792618800"/>
+    <Message>Usuario eliminado exitosamente: admin</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956923793" thread="AWT-EventQueue-0" level="INFO" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956923" nanoOfSecond="793617800"/>
+    <Message>=== ELIMINACIÓN COMPLETADA CON ÉXITO ===</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956924565" thread="AWT-EventQueue-0" level="DEBUG" loggerName="service.UsuarioService" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956924" nanoOfSecond="565516100"/>
+    <Message>Listando todos los usuarios</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956924568" thread="AWT-EventQueue-0" level="INFO" loggerName="dao.UsuarioDAO" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956924" nanoOfSecond="568515500"/>
+    <Message>Se obtuvieron 1 usuarios de la base de datos</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956930065" thread="AWT-EventQueue-0" level="INFO" loggerName="Form.FormularioAppORM" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956930" nanoOfSecond="65662800"/>
+    <Message>Cerrando aplicación...</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956930065" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956930" nanoOfSecond="65662800"/>
+    <Message>Cerrando SessionFactory de Hibernate...</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956930068" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956930" nanoOfSecond="68662900"/>
+    <Message>SessionFactory cerrada correctamente</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956930069" thread="AWT-EventQueue-0" level="INFO" loggerName="util.HibernateUtil" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956930" nanoOfSecond="69205600"/>
+    <Message>ServiceRegistry destruido correctamente</Message>
+    <ContextMap/>
+  </Event>
+
+  <Event xmlns="http://logging.apache.org/log4j/2.0/events" timeMillis="1763956930069" thread="AWT-EventQueue-0" level="INFO" loggerName="Form.FormularioAppORM" endOfBatch="false" loggerFqcn="org.apache.logging.log4j.spi.AbstractLogger" threadId="37" threadPriority="6">
+    <Instant epochSecond="1763956930" nanoOfSecond="69205600"/>
+    <Message>SessionFactory de Hibernate cerrado correctamente</Message>
+    <ContextMap/>
+  </Event>
+</Events>

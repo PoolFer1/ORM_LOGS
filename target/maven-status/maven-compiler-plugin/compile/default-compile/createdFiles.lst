@@ -1,0 +1,13 @@
+Form\FormularioAppORM$4.class
+model\Perfil.class
+Form\FormularioAppORM$3.class
+model\Usuario.class
+Form\FormularioAppORM$7.class
+service\UsuarioService.class
+util\HibernateUtil.class
+Form\FormularioAppORM$1.class
+Form\FormularioAppORM$2.class
+Form\FormularioAppORM.class
+Form\FormularioAppORM$6.class
+dao\UsuarioDAO.class
+Form\FormularioAppORM$5.class

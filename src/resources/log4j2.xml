@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Configuration status="WARN">
+    <Properties>
+        <Property name="logPath">logs</Property>
+        <Property name="appName">ORM-Application</Property>
+    </Properties>
+
+    <Appenders>
+        <!-- Console Appender para desarrollo -->
+        <Console name="Console" target="SYSTEM_OUT">
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %logger{36} - %msg%n"/>
+        </Console>
+
+        <!-- File Appender para logs XML (bien formado) -->
+        <File name="XMLFile" 
+              fileName="${logPath}/application-log.xml"
+              append="false">
+            <XMLLayout complete="true" compact="false" properties="true" />
+        </File>
+
+        <!-- File Appender para logs de texto (adicional para debugging) -->
+        <RollingFile name="TextFile" 
+                     fileName="${logPath}/application.log"
+                     filePattern="${logPath}/application-%d{yyyy-MM-dd}-%i.log">
+            <PatternLayout>
+                <Pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n</Pattern>
+            </PatternLayout>
+            <Policies>
+                <TimeBasedTriggeringPolicy interval="1" modulate="true"/>
+                <SizeBasedTriggeringPolicy size="10 MB"/>
+            </Policies>
+            <DefaultRolloverStrategy max="10"/>
+        </RollingFile>
+    </Appenders>
+
+    <Loggers>
+        <!-- Logger para la aplicación -->
+        <Logger name="dao" level="debug" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="XMLFile"/>
+            <AppenderRef ref="TextFile"/>
+        </Logger>
+
+        <Logger name="service" level="debug" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="XMLFile"/>
+            <AppenderRef ref="TextFile"/>
+        </Logger>
+
+        <Logger name="util" level="info" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="XMLFile"/>
+            <AppenderRef ref="TextFile"/>
+        </Logger>
+
+        <!-- Logger para Hibernate (opcional - menos verboso) -->
+        <Logger name="org.hibernate" level="warn" additivity="false">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="TextFile"/>
+        </Logger>
+
+        <Logger name="org.hibernate.SQL" level="debug" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <Logger name="org.hibernate.type.descriptor.sql.BasicBinder" level="trace" additivity="false">
+            <AppenderRef ref="Console"/>
+        </Logger>
+
+        <!-- Root Logger -->
+        <Root level="info">
+            <AppenderRef ref="Console"/>
+            <AppenderRef ref="XMLFile"/>
+            <AppenderRef ref="TextFile"/>
+        </Root>
+    </Loggers>
+</Configuration>
